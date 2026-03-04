@@ -1,13 +1,13 @@
 {
-    "name": "muda-coin-dev-con",
-    "build": {
-        "dockerfile": "Dockerfile"
-    },
-    "customizations": {
-        "vscode": {
-            "extensions": [
-                "biomejs.biome"
-            ]
-        }
-    }
+	"name": "muda-coin-dev-con",
+	"build": {
+		"dockerfile": "Dockerfile"
+	},
+	"customizations": {
+		"vscode": {
+			"extensions": [
+				"biomejs.biome"
+			]
+		}
+	}
 }
