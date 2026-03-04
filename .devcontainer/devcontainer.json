@@ -1,5 +1,5 @@
 {
-    "name": "Node.js & TypeScript",
+    "name": "muda-coin-dev-con",
     "build": {
         "dockerfile": "Dockerfile"
     },
@@ -9,6 +9,5 @@
                 "biomejs.biome"
             ]
         }
-    },
-    "remoteUser": "node"
+    }
 }

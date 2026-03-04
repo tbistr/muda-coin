@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/vscode/devcontainers/typescript-node:18-bullseye
+FROM mcr.microsoft.com/vscode/devcontainers/typescript-node:22-bookworm
 
 RUN apt-get update && \
     DEBIAN_FRONTEND=noninteractive \
@@ -6,4 +6,4 @@ RUN apt-get update && \
     fish \
     && rm -rf /var/lib/apt/lists/*
 
-RUN npm install -g yarn
+RUN npm install -g bun
