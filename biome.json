@@ -6,7 +6,10 @@
 		"useIgnoreFile": true
 	},
 	"files": {
-		"includes": ["src/**/*"],
+		"includes": [
+			"src/**/*",
+			"!src/index.css"
+		],
 		"ignoreUnknown": false
 	},
 	"formatter": {
